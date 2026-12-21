@@ -85,6 +85,9 @@ Every technical chapter and mini-lab ties back to these three established-storef
   - [Chapter 8: Industry Economics, Business Cases & Approaching Customers](chapters/08-industry-economics-gtm.md)
   - [Chapter 9: Capstone — Designing & Scoping Your v1 Extensible Platform](chapters/09-capstone.md)
 
+- Asides:
+  - [Aside: Applying the Agent-Native Platform to MLS & Real Estate Boards](asides/mls-real-estate-board.md)
+
 ## Progress Tracker
 
 - [ ] Ch. 1: Post-Storefront Foundations
